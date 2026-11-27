@@ -1,8 +1,8 @@
 # ⚔️ O Herói!
 
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-4.27-313131?style=for-the-badge&logo=unrealengine)
-![Blueprints](https://img.shields.io/badge/Blueprints-Visual%20Scripting-007ACC?style=for-the-badge)
-![Paper2D](https://img.shields.io/badge/Paper2D-Pixel%20Art-orange?style=for-the-badge)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-4.27-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Blueprints](https://img.shields.io/badge/Blueprints-Visual_Scripting-007ACC?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Paper2D](https://img.shields.io/badge/Paper2D-Pixel_Art-FF8C00?style=for-the-badge)
 
 > Jogo de ação e aventura em estilo **2.5D** desenvolvido na **Unreal Engine 4.27**, combinando cenários tridimensionais com personagens e inimigos em *pixel art* (Paper2D).
 
@@ -55,4 +55,4 @@ Em **O Herói!**, o jogador atravessa diferentes biomas — passando pela **Vila
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/IanLucca1/O-Heroi.git](https://github.com/IanLucca1/O-Heroi.git)
+   git clone https://github.com/IanLucca1/O-Heroi.git
