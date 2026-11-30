@@ -56,3 +56,7 @@ Em **O Herói!**, o jogador atravessa diferentes biomas — passando pela **Vila
 1. Clone este repositório:
    ```bash
    git clone https://github.com/IanLucca1/O-Heroi.git
+
+## ✨️
+Link pro jogo na Itch.io:
+https://ian-lucca.itch.io/o-heroi
